@@ -1,1 +1,1 @@
-![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/AWS-deployment-diagram.jpg)
+gdfgdf
