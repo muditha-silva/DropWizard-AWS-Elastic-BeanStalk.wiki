@@ -14,4 +14,4 @@
 
 _**By following the above steps we can create a private VPC in a particuler Region**_
 
-[Next Page (Create Subnets)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/Create-Subnets)
+[Next Page (Create Subnets)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/Create-Subnets-%28One-public-subnet-and-two-private-subnets%29)
