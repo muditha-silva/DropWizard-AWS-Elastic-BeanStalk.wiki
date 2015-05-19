@@ -19,4 +19,4 @@
 
 
  
-[Next Page (Create a private VPC)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/Create-a-privat-VPC)
+[Next Page (Create a private VPC)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/VPC-Configuration)
