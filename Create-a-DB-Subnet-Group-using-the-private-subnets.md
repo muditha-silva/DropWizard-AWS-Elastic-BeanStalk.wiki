@@ -19,3 +19,5 @@ _**Select the other private subnet we have created based on the availability zon
 _**Once the subnets are added create the DB subnet group by clicking the "Create"**_
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-28.jpg)
+
+[Next Page (Launch MySql DB instance)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/Create-MySql-RDS-DB-Instance)
