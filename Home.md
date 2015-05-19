@@ -9,8 +9,8 @@
 ### AWS configuration steps.Each configuration step will be explain in detail.
 
 * Create a private VPC.
-* Create public subnet inside the private VPC (Assign a internet gateway).
-* Create two private subnets inside the VPC.
+* Create three subnets inside the private VPC (usage one public subnet and two private subnets) .
+* Assign an Internet gateway to public subnet via a routing table (Make the subnet public).
 * Create Public security group.
 * Create RDS security group which allows only inbound and outbound traffic from the public security group.
 * Create DB Subnet Group using the private subnets.
