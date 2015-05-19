@@ -8,6 +8,6 @@
 
 ![Select your VPCs click Create VPC](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-2.jpg)
 
-**In Create VPC pop up enter a name and CIDR block click Yes,Create**
+**In Create VPC pop up enter a name and CIDR block click Yes, Create**
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-3.jpg)
