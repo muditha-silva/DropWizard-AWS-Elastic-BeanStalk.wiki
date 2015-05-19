@@ -27,3 +27,4 @@ _**Click the "Outbound Rules" tab of the RDS security group. Allow outbound traf
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-23.jpg)
 
+[Next Page (Create DB subnet group)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/Create-a-DB-Subnet-Group-using-the-private-subnets)
