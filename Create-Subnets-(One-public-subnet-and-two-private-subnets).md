@@ -1,4 +1,4 @@
-### Create public/private subnet inside the private VPC (Assign a internet gateway)
+### Create public/private subnet inside the private VPC
 
 _**In VPC dash board click**_ **"Subnets"** and **"Create Subnet"**
 
