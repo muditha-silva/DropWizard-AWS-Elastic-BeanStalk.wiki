@@ -11,4 +11,8 @@ Steps needed.
 * Create DB Subnet Group using the private subnets.
 * Create a MySQl RDS instance using the DB subnet group and RDS security group.
 * Create a EC2 instance inside the public subnet and make sure it can access the MySql server.
+
+Deployment Architecture 
+
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/AWS-deployment-diagram.jpg)
  
