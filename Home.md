@@ -2,7 +2,8 @@
 
 ### This section will guide AWS environment configurations needed for the sample DropWizrd application to deploy in AWS Elastic BeanStalk.
 
-Steps needed.
+AWS configuration steps.Each step configurations will be explain in detail.
+
 * Create a private VPC.
 * Create public subnet inside the private VPC (Assign a internet gateway).
 * Create two private subnets inside the VPC.
@@ -16,4 +17,4 @@ Deployment Architecture
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/AWS-deployment-diagram.jpg)
  
-[Next Page](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/Create-a-privat-VPC)
+[Next Page (Create a private VPC)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/Create-a-privat-VPC)
