@@ -2,6 +2,7 @@
 
 ### This section will guide AWS environment configurations needed for the sample DropWizrd application to deploy in AWS Elastic BeanStalk.
 
+Steps needed.
 * Create a private VPC.
 * Create public subnet inside the private VPC (Assign a internet gateway).
 * Create two private subnets inside the VPC.
