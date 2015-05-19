@@ -1,4 +1,4 @@
-Create an Internet Gateway
+### Create an Internet Gateway
 
 _**In VPC dash board click**_ **"Internet Gateways"** _**and click**_ **"Create Internet Gateway"**
 
