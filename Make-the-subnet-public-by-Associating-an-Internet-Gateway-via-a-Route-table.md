@@ -25,3 +25,5 @@ _**Select the the subnet intended to be public and click**_ **"Save"**
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-17.jpg)
 
 _**By Following the above steps we have created a public subnet. This public subnet will be utilize by the Elastic Beanstalk for its deployment.**_
+
+[Next Page (Create Security Groups)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/Create-Security-Groups)
