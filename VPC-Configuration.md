@@ -11,3 +11,5 @@
 **In Create VPC pop up enter a name and CIDR block click Yes, Create**
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-3.jpg)
+
+By following the above steps we create private VPC in a Region
