@@ -8,7 +8,7 @@ _**Give a name for the route table and select the private VPC**_
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-13.jpg)
 
-_**Select the created Route Table in the**_ **"Routes"** _**Tab click**_ **"Edit"**
+_**Select the created Route Table, in the**_ **"Routes"** _**Tab click**_ **"Edit"**
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-14.jpg)
 
@@ -23,3 +23,5 @@ _**Select the route table entry. Click the**_  **"Subnet Associations"** _**tab.
 _**Select the the subnet intended to be public and click**_ **"Save"**
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-17.jpg)
+
+_**By Following the above steps we have created a public subnet. This public subnet will be utilize by the Elastic Beanstalk for its deployment.**_
