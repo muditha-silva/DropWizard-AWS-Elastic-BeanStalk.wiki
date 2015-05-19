@@ -4,7 +4,7 @@ _**VPC dash board Click**_ **"Security Group"** _**and Click**_ **"Create Securi
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-18.jpg)
 
-_**Create a public security group intended to use as a public security group.**_
+_**Create a security group intended to use as a public security group.**_
 _**Select the private VPC created.**_
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-19.jpg)
