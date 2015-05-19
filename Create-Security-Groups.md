@@ -1,4 +1,4 @@
-### Create a public and RDS security goups.
+### Create a public and Relational Data Service (RDS) security goups.
 
 _**VPC dash board Click**_ **"Security Group"** _**and Click**_ **"Create Security Group"**
 
