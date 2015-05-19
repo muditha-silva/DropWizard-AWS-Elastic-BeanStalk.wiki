@@ -1,0 +1,18 @@
+Create an Internet Gateway
+
+_**In VPC dash board click**_ **"Internet Gateways"** _**and click**_ **"Create Internet Gateway"**
+
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-8.jpg)
+
+_**Give a name for the Internet Gateway**_
+
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-9.jpg)
+
+_**Attache a VPC to the Internet Gateway**_
+
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-10.jpg)
+
+_**Select the private VPC and attach it to the VPC**_
+
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-11.jpg)
+
