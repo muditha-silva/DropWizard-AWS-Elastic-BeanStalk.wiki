@@ -8,7 +8,7 @@ _**In RDS dash board click**_ **"Subnet Groups"** _**and**_ **"Create DB Subnet 
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-25.jpg)
 
-_**Give a name and a description. Select the private VPC we have created. Select the private subnet we have created in the previous step based on the availability zone it exist. We have created the two private subnets in two availability zones. Click the "Add".**_
+_**Give a name and a description. Select the private VPC we have created. Select the private subnet we have created in the previous step based on the availability zone it exist. (We have created the two private subnets in two availability zones in the previous subnet creation step). Click the "Add".**_
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-26.jpg)
 
