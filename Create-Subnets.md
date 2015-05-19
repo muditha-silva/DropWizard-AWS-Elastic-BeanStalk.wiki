@@ -1,7 +1,20 @@
 ### Create public/private subnet inside the private VPC (Assign a internet gateway)
 
+_**In VPC dash board click**_ **"Subnets"** and **"Create Subnet"**
+
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-4.jpg)
 
+_**Create three subnets (One public subnet and two private subnets)**_
+_**By Default subnets are private until we associate a internet gateway via routing table.**_
+
+_**CIDR block 10.0.0.0/24 for public subnet. Select the private VPC we have cerated.**_
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-5.jpg)
 
+_**CIDR block 10.0.1.0/24 for private subnet 1. Select the private VPC we have cerated.**_
+
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-6.jpg)
+
+_**CIDR block 10.0.2.0/24 for private subnet 2. Select the private VPC we have cerated.**_
+
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-7.jpg)
