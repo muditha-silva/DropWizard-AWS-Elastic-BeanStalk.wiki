@@ -6,7 +6,7 @@
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/AWS-deployment-diagram.jpg)
 
-### AWS configuration steps.Each configuration step will be explain in detail.
+### AWS Environment configuration steps.Each configuration step will be explain in detail.
 
 * Create a private VPC.
 * Create three subnets inside the private VPC (usage one public subnet and two private subnets) .
