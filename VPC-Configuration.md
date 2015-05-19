@@ -1,10 +1,10 @@
 ## Create a private VPC
 
-**_In AWS console click the VPC_**
+**_In AWS console click the_ "VPC"**
 
 ![AWS console click VPC](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-1.jpg)
 
-**_Select your VPCs click Create VPC_**
+**_Select_ "your VPCs" _click_ "Create VPC"**
 
 ![Select your VPCs click Create VPC](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-2.jpg)
 
