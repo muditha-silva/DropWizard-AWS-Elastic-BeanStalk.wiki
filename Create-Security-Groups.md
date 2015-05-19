@@ -23,3 +23,6 @@ _**Select the RDS private security group "microServicesRDSSG". Click the "Inboun
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-22.jpg)
 
+Click the "Outbound Rules" tab of the RDS security group. Allow outbound traffic from the public security group "microServicesPublicSG". Once completed click**_ **"Save"**.
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-23.jpg)
+
