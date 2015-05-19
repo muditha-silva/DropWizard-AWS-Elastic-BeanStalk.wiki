@@ -1,6 +1,6 @@
 ### Create a Route table
 
-_**In VPC dash board click**_ **"Route Tables"** _** and click **_**"Create Route Table"**
+_**In VPC dash board click**_ **"Route Tables"** _**and click**_ **"Create Route Table"**
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-12.jpg)
 
