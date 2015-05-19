@@ -1,5 +1,13 @@
 # Welcome to the DropWizard-AWS-Elastic-BeanStalk wiki!
 
-## This document will guide AWS environment configurations needed for the sample DropWizrd application to deploy in AWS Elastic BeanStalk.
+### This section will guide AWS environment configurations needed for the sample DropWizrd application to deploy in AWS Elastic BeanStalk.
+
+* Create a private VPC.
+* Create public subnet inside the private VPC (Assign a internet gateway).
+* Create two private subnets inside the VPC.
+* Create Public security group.
+* Create RDS security group which allows only inbound and outbound traffic from the public security group.
+* Create DB Subnet Group using the private subnets.
+* Create a MySQl RDS instance using the DB subnet group and RDS security group.
+* Create a EC2 instance inside the public subnet and make sure it can access the MySql server.
  
-![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/AWS-deployment-diagram.jpg)
