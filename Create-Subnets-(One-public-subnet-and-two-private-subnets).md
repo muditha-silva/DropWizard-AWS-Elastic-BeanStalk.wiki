@@ -21,5 +21,4 @@ _**CIDR block 10.0.2.0/24 for private subnet 2. Select the private VPC we have c
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-7.jpg)
 
-Next Page
 
