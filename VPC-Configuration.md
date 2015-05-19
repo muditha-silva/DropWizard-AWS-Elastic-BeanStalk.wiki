@@ -13,3 +13,4 @@
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-3.jpg)
 
 _**By following the above steps we can create a private VPC in a particuler Region**_
+
