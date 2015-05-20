@@ -36,3 +36,5 @@ _**By using Route53 now we have add a CNAME (mysql.local) for MySql host name**_
  
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-41.jpg)
 
+[Next Page (Using an EC2 instance connect to MySql Server)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/Create-an-EC2-instance-inside-the-public-subnet-using-the-public-security-group-and-make-sure-the-instance-can-access-the-MySql-server/_edit)
+
