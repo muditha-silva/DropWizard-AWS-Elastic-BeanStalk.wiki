@@ -30,3 +30,5 @@ _**Notice the endpoint url,subnet group,security group.**_
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-35.jpg)
 
 **Now we have created our AWS environment. Using the Elastic BeanStalk we can deploy the DropWizad Application as a docker image inside the public subnet.**
+
+[Next Page (Create CNAME for MySql Host)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/Using-Route53-private-hosted-zone-add-a-CNAME-record-for-the-MySql-host)
