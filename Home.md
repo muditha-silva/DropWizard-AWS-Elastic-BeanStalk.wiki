@@ -6,6 +6,8 @@
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/AWS-deployment-diagram.jpg)
 
+Inside a private vpc create public subnet and a private subnet. The public subnet has make public by associating a Internet Gateway via route table. The EC2 instances which resides in the public subnet are utilizing the public security group. This public subnet is used by the Elastic BeanStalk deployment when deploying the Docker image. The RDS instances will use the private subnet. The RDS security group is configured in a way which allows only inbound and outbound traffic from the public security group.
+
 ### AWS Environment configuration steps.Each configuration step will be explain in detail.
 
 * Create a private VPC.
