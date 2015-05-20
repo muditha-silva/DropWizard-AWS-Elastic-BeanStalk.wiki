@@ -15,3 +15,11 @@
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb8.jpg)
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb9.jpg)
+
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb10.jpg)
+
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb11.jpg)
+
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb12.jpg)
+
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb13.jpg)
