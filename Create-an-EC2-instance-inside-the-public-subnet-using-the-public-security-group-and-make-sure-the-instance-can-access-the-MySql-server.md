@@ -16,7 +16,7 @@ _**Follow the Wizard**_
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-47.jpg)
 
-_**Select the created private VPC for the Network ,Select the created public subnet for the Subnet and select Enable for Auto-assighn Public IP**_
+_**Select the created private VPC for the "Network" ,Select the created public subnet for the "Subnet" and select Enable for "Auto-assighn Public IP"**_
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-48.jpg)
 
@@ -29,16 +29,20 @@ _**Use the public security group we have created.**_
 
 _**Follow the wizard and launch the EC2 instance. In the Review section of the Wizard make sure to use existing key pair or create a new key pair and download .(This is needed for ssh to the EC2 instance)**_
 
-_**Click the instances in EC2 dash board and select the EC2 instance. click the connect. Follow the instructions in the connect popup to SSh to the EC2 instance.**_
+_**Click the "Instances" in EC2 dash board and select the EC2 instance. click the "Connect". Follow the instructions in the connect popup to SSh to the EC2 instance.**_
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-50.jpg)
 
-Once SSH and remote connect to the EC2 instance using the command line console run the following commands.
-* Install the MySql client
+**Once SSH and remote connect to the EC2 instance using the command line console run the following commands.**
+
+**Install the MySql client (depending on the Linux flavor use "yum" or "apt-get")**
 * $ sudo yum install mysql
 
-Connect to MySql server 
-* $ mysql -h<hostname> -u<username> -p<password>
-* $ mysql -hmysql.local -uroot -p......
+**Connect to MySql server using the RDS hostname or Route53 CNAME entry**
+* $ mysql -h<"hostname"> -u<"username"> -p<"password">
+* $ mysql -hmysql.local -uroot -prootpassword
+
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-51.jpg)
+
+**This ends the AWS environment configuration steps needed.**
