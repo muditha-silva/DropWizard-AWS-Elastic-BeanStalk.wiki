@@ -1,6 +1,6 @@
 # Welcome to the DropWizard-AWS-Elastic-BeanStalk wiki!
 
-## This section will guide AWS environment configurations needed for the sample DropWizrd application to deploy in AWS Elastic BeanStalk.
+## This section will guide AWS environment configurations needed for the sample DropWizrd application to deploy as a docker image using AWS Elastic BeanStalk.
 
 ### Deployment Architecture 
 
@@ -14,6 +14,7 @@
 * Create security groups. Create a public security group and a Relational Data Serice (RDS) security group,the RDS security group allows only inbound and outbound traffic from the public security group.
 * Create a DB Subnet Group using the private subnets.
 * Create a MySQl RDS instance using the DB subnet group and RDS security group.
+* Using Route53 private hosted zone add a CNAME record for the MySql host.
 * Create a EC2 instance inside the public subnet and make sure it can access the MySql server.
 
 
