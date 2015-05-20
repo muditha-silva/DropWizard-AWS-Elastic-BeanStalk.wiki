@@ -1,4 +1,4 @@
-### In this section we create a route53 private hosted zone ,add a CNAME entry for the MySql Host.
+### In this section we create a Route53 private hosted zone ,add a CNAME entry for the MySql Host.
 
 To use private hosted zones, you must set the following Amazon VPC settings to true:
 * enableDnsHostnames
