@@ -13,6 +13,6 @@ Using the Route53 private hosted zone add a CNAME entry for the RDS instance hos
 
 1.  Configure AWS deployment environment. [Follow the Link](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/AWS-Environment-configuration-steps)    
 2.  Create a docker image to deploy in Elastic BeanStalk [Refer to README file Deploying the application in the Elastic BeanStalk as a Docker image section.](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/README.md#deploying-the-application-in-the-elastic-beanstalk-as-a-docker-image)  
-3.  Deploy the docker image using AWS Elastic BeanStalk.  
+3.  Deploy the docker image using AWS Elastic BeanStalk. [Follow the Link](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/Deploy-the-Docker-image-using-AWS-Elastic-BeanStalk.)  
 
 
