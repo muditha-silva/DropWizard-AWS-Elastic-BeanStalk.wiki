@@ -20,8 +20,15 @@ _**Select the created private VPC for the Network ,Select the created public sub
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-48.jpg)
 
+_**Follow the Step 4 and 5 with default options**_
+
+_**Use the public security group we have created.**_ 
+
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-49.jpg)
+
+
+_**Follow the wizard and launch the EC2 instance. In the Review section of the Wizard make sure to use existing key pair or create a new key pair and download .(This is needed for ssh to the EC2 instance)**_
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-50.jpg)
 
-https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-51.jpg
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-51.jpg)
