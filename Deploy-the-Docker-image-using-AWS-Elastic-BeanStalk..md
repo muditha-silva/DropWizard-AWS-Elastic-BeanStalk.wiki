@@ -51,3 +51,5 @@
 **Once the deployment completes Use the Elastic BeanStalk URL**
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb13.jpg)
+
+![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb15.jpg)
