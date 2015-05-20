@@ -16,15 +16,15 @@ _**In AWS console click the Route53**_
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-36.jpg)
 
-_**Click "Hosted Zones" and click "Create Hozted Zones"**_
+_**Click "Hosted Zones" and click "Create Hosted Zones"**_
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-37.jpg)
 
-_**Create a private Hozted Zone . Add "local" as domain name,Select private hozted zone as type, select the private VPC and create.**_
+_**Create a private Hosted Zone . Add "local" as domain name,Select private hosted zone as type, select the private VPC and create.**_
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-38.jpg)
 
-_**Select the created private hozted zone click the "Go to Record Sets"**_  
+_**Select the created private hosted zone click the "Go to Record Sets"**_  
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-39.jpg)
 
