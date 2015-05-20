@@ -40,8 +40,14 @@
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb10.jpg)
 
+**In the VPC configuration, Select the private VPC we have created, Click `Associate a Public IP Address`, Select the public subnet we have created inside the VPC, Select the correct public security group we have created. Click `Next`**
+
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb11.jpg)
 
+**Follow the Wizard and deploy the Docker image Click the `View Events` to view the deployment progress**
+
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb12.jpg)
+
+**Once the deployment completes Use the Elastic BeanStalk URL**
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb13.jpg)
