@@ -24,13 +24,19 @@
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb6.jpg)
 
-Click `Upload Your Own` and attach the .zip file. [Refer to Create a zip file to deploy in Elastic BeanStalk](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/README.md#create-a-zip-file-to-deploy-in-elastic-beanstalk) 
+**Click `Upload your own` and attach the .zip file. [Refer to Create a zip file to deploy in Elastic BeanStalk](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/README.md#create-a-zip-file-to-deploy-in-elastic-beanstalk) Click `Next'**
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb7.jpg)
 
+**Check the Availability of the URL and Click `Next`**
+
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb8.jpg)
 
+**Click `Create this environment inside a VPC`. By doing so the docker image will be up in our own VPC subnet.**
+**Click `Next`**
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb9.jpg)
+
+**Select EC2 instance type as `t1-micro` and select a EC2 key pair for remotely connecting to this instance.**
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb10.jpg)
 
