@@ -52,6 +52,6 @@
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb13.jpg)
 
-** Using the URL http://ELB Host Name/Swagger access the API services**
+**Using the URL http://ELB Host Name/Swagger access the API services**
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/elb15.jpg)
