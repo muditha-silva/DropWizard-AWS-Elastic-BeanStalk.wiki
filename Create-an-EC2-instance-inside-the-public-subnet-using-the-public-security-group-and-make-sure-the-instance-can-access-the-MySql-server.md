@@ -29,6 +29,16 @@ _**Use the public security group we have created.**_
 
 _**Follow the wizard and launch the EC2 instance. In the Review section of the Wizard make sure to use existing key pair or create a new key pair and download .(This is needed for ssh to the EC2 instance)**_
 
+_**Click the instances in EC2 dash board and select the EC2 instance. click the connect. Follow the instructions in the connect popup to SSh to the EC2 instance.**_
+
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-50.jpg)
+
+Once SSH and remote connect to the EC2 instance using the command line console run the following commands.
+Install the MySql client
+$ sudo yum install mysql
+
+Connect to MySql server 
+$ mysql -h<hostname> -u<username> -p<password>
+$ mysql -hmysql.local -uroot -p......
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-51.jpg)
