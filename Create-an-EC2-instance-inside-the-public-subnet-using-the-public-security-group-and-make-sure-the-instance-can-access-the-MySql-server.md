@@ -53,3 +53,5 @@ If there is a permission issue check `mysql.user` table
 **This ends the AWS environment configuration steps needed.**
 
 [Next (Create a docker image to deploy in Elastic BeanStalk)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/README.md#deploying-the-application-in-the-elastic-beanstalk-as-a-docker-image)
+
+[Next (Deploy the docker image using AWS Elastic BeanStalk)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/Deploy-the-Docker-image-using-AWS-Elastic-BeanStalk.)
