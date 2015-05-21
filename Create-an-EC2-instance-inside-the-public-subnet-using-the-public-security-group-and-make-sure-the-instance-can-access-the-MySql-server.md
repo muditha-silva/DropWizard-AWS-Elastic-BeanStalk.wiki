@@ -51,3 +51,5 @@ _**Click the "Instances" in EC2 dash board and select the EC2 instance. click th
 If there is a permission issue check `mysql.user` table 
 
 **This ends the AWS environment configuration steps needed.**
+
+[Next (Create a docker image to deploy in Elastic BeanStalk)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/README.md#deploying-the-application-in-the-elastic-beanstalk-as-a-docker-image)
