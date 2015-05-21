@@ -36,11 +36,11 @@ _**Click the "Instances" in EC2 dash board and select the EC2 instance. click th
 **Once SSH and remote connect to the EC2 instance using the command line console run the following commands.**
 
 **Install the MySql client (depending on the Linux flavor use "yum" or "apt-get")**
-* $ sudo yum install mysql
+* $ `sudo yum install mysql`
 
 **Connect to MySql server using the RDS hostname or Route53 CNAME entry**
-* $ mysql -h<"hostname"> -u<"username"> -p<"password">
-* $ mysql -hmysql.local -uroot -prootpassword
+* $ `mysql -h<"hostname"> -u<"username"> -p<"password">`
+* $ `mysql -hmysql.local -uroot -prootpassword`
 
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-51.jpg)
