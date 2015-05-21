@@ -17,3 +17,5 @@ _**Select the private VPC and attach it to the VPC**_
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-11.jpg)
 
 By following the above steps we associate an Internet Gateway to the private VPC.  
+
+[Next Page (Make the subnet public)](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/wiki/Make-the-subnet-public-by-Associating-an-Internet-Gateway-via-a-Route-table)
