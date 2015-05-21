@@ -1,6 +1,6 @@
 ### Create public/private subnet inside the private VPC
 
-_**In VPC dash board click**_ **"Subnets"** and **"Create Subnet"**
+_**In VPC dash board click**_ **`Subnets`** _**and**_ **`Create Subnet`**
 
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-4.jpg)
 
