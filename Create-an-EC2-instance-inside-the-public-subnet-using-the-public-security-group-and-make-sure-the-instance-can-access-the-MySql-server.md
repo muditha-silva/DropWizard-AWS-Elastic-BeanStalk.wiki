@@ -46,7 +46,7 @@ _**Click the "Instances" in EC2 dash board and select the EC2 instance. click th
 ![](https://github.com/muditha-silva/DropWizard-AWS-Elastic-BeanStalk/blob/master/images/private-vpc-51.jpg)
 
 **Run the SQL scripts resides in the `dropwizad-app/scripts` using the root user.**    
-**Make user you can connect to the development DB (phonebook) using the user name (phonebookuser) and password (phonebookpassword).**  
+**Make sure you can connect to the development DB (phonebook) using the user name (phonebookuser) and password (phonebookpassword).**  
 * $ `mysql -hmysql.local -uphonebook -pphonebookuser phonebook`  
 If there is a permission issue check `mysql.user` table 
 
