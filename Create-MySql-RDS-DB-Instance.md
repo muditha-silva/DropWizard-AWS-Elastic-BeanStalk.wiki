@@ -1,6 +1,6 @@
 ### Create a MySql RDS DB instance using the subnet group and RDS security group
 
-**This MySql DB instance is not publicly available. This is only available for the EC2 instances which are associate with the public security group inside the public subnet we have created.**
+**This MySql DB instance is not publicly available. This is only available for the EC2 instances which are associate with the public security group.**
 
 _**In RDS dashboard click "Instances" and "Launch DB Instances"**_
 
